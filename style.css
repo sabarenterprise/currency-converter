@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRLYbfFqvY_BEsKsr-nrizMk2GLaYCzuGlQ&s');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0px;
+    background: rgb(87, 87, 180);
+    color: beige;
+    border: 2px solid rgb(16, 16, 61);
+    border-radius: 10px;
+    box-shadow: 4px 5px 10px rgb(182, 178, 178);
+    width: 350px;
+    flex-direction: column;
+}
+
+.container header{
+    font-size: 22px;
+    font-weight: 600;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    color: lightgoldenrodyellow;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+form p{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+form input{
+    width: 100%;
+    padding: 5px;    
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.drop-list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.drop-list .from, .drop-list .to{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} 
+
+.drop-list select{
+    width: 100%;
+    padding: 8px 4px;
+    cursor: pointer;
+    border: 1px solid darkblue;
+    border-radius: 12px;
+}
+
+form button{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(6, 6, 60);
+    border-radius: 10px;
+    background-color: lightskyblue;
+    color: darkslategray;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+form button:hover{
+    background-color: rgb(23, 38, 95);
+    color: linen;
+}
+
+form button:active{
+    transform: scale(0.97);
+    cursor: pointer;
+}
+
+.exchange-rate{
+    text-align: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+}

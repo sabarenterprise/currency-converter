@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Currency Converter</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>Currency Converter</header>
+            <br/>
+            <form>
+                <div class="amount">
+                    <p>Masukkan Jumlah : </p>
+					<input type="number" min="1" step="1" placeholder="Masukkan jumlah">
+                </div>
+                <div class="drop-list">
+                    <div class="from">
+                        <p>Dari : </p>
+                        <select id="fromCurrency">
+                        </select>
+                    </div>
+                    <div class="to">
+                        <p>Ke : </p>
+                        <select id="toCurrency">
+                        </select>
+                    </div>
+                </div>
+                <button id="calc-btn">
+                    Hitung
+                </button>
+				<button type="button" id="reset-btn">
+					Reset
+				</button>                
+				<div class="exchange-rate">
+                    Kurs
+                </div>
+            </form>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
